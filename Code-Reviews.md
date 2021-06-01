@@ -19,13 +19,11 @@ Make sure your commit messages are descriptive and succinct. Commit messages sho
 Examples
 
 ```jsx
-fix: change var into let for several variables
-
-scoping of var variables led to unexpected behaviour. changing "vars" into "lets" fixed scoping of the variables, thus removing unexpected behaviour.
+fix: Remove Console.Writeline 
 ```
 
 ```jsx
-feat: a feature for recipients
+feat: a feature for drone delivery 
 ```
 
 ### Types
