@@ -1,4 +1,4 @@
-*Up to date as of 16 Feb 2021*
+*Up to date as of June 1st 2021*
 
 # Current Directory Structure Summary
 Below is a diagram summarizing the directory structure and relevance of each folder. There are additional sub-sections that expand upon the summary of some files/directories.
