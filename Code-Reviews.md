@@ -19,7 +19,7 @@ Make sure your commit messages are descriptive and succinct. Commit messages sho
 Examples
 
 ```jsx
-fix: Remove Console.Writeline 
+fix: remove Console.Writeline 
 ```
 
 ```jsx
