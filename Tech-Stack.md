@@ -4,23 +4,19 @@ If there is a learning resource that really helped you feel free to add it to th
 
 ## Front End
 
-### React.js
+For the frontend, we use C# Winforms to help with building user interfaces (UIs), building the logic for determining what UI to show to a user, and pulling responses from Tello to display for the users. We also use OpenGL to render out the real-time 3D coordinates of Tello.
 
-The core of the application has been built on React.js and the very helpful open-source boilerplate tool, `create-react-app`.
+### C# Winforms
 
-To briefly explain, React.js helps with building user interfaces (UIs), building the logic for determining what UI to show to a user, and pulling data to populate the UI.
+Looking at the code base and working through tutorials will be much more informative and give you a sense of how to best use C# Winforms. If you're unfamiliar with C# Winforms, work through some of the recommend learning resources below:
 
-Looking at the code base and working through tutorials will be much more informative and give you a sense of how to best use React. If you're unfamiliar with React, work through some of the recommend learning resources below:
+- [C# Winforms' Official Getting Started Docs](https://docs.microsoft.com/en-us/visualstudio/get-started/csharp/?view=vs-2019)
+- [C# Winforms' Official Tutorial](https://docs.microsoft.com/en-us/visualstudio/get-started/csharp/?view=vs-2019)
+- [Introduction to C# Winforms](https://www.youtube.com/watch?v=zfz49gjnjcY)
 
-- [React's Official Getting Started Docs](https://reactjs.org/docs/getting-started.html)
-- [React's Official Tutorial](https://reactjs.org/tutorial/tutorial.html)
-- [Fullstack Open: Introduction to React](https://fullstackopen.com/en/part1)
-- [Build an Expense Tracker in React](https://www.youtube.com/watch?v=XuFDcZABiDQ&feature=youtu.be)
+### OpenGL
 
 ## Back End
 
-For the backend, our codebase relies on Google Firebase to do much of the heavy lifting. By using Google Firebase, and its accompanying React libraries, we're able to focus on our business logic without having to worry too much about the exact workings of various other services. The following section highlights the Google Firebase services we're using, and how we are using them.
+For the backend, our codebase inherits the logic of communicating with Tello Drone via a codebase named TelloLib by Kragrathea. The detail implementation of this logic can be found under TelloLib folder in our Tello_GUI solution. 
 
-### Google Authentication
-
-Our users are required to create and have a Google account to use the application. As a result, we can rely on Google's authentication and login system without having to write the logic and manage security ourselves. This is _huge_, as security and user management can quickly become a headache without dedicated engineers who keep up with the cybersecurity space and industry best practices.
