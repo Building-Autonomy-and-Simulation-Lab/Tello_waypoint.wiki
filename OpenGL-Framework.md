@@ -16,11 +16,11 @@ I find it easy to use Visual Studio
 
 - .NET Framework 4.7.2
 
-![](https://github.com/AriNguyen/GL-Robot-Track-Control/tree/master/public_img/select_new_project.png)
+![](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/select_new_project.png)
 
-![](https://github.com/AriNguyen/GL-Robot-Track-Control/tree/master/public_img/select_form.png)
+![](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/select_form.png)
 
-![](https://github.com/AriNguyen/GL-Robot-Track-Control/tree/master/public_img/create_project.png)
+![](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/create_project.png)
 
 ### 2. Download all required dependency
 
@@ -29,9 +29,9 @@ Use NuGet Package to download:
 - OpenTK 3.1.0
 - OpenTK.GLControl 3.1.0
 
-![](https://github.com/AriNguyen/GL-Robot-Track-Control/tree/master/public_img/manage_nuget.png)
+![](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/manage_nuget.png)
 
-![](https://github.com/AriNguyen/GL-Robot-Track-Control/tree/master/public_img/manage_nuget_2.png)
+![](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/manage_nuget_2.png)
 
 ### 3. Clone this repo
 ```shell
@@ -39,10 +39,10 @@ git clone https://github.com/AriNguyen/GL-Robot-Track-Control.git
 ```
 
 ### 4. Add this project to your new project
-![](https://github.com/AriNguyen/GL-Robot-Track-Control/tree/master/public_img/add_existing_project.png)
+![](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/add_existing_project.png)
 
-![](https://github.com/AriNguyen/GL-Robot-Track-Control/tree/master/public_img/add_existing_project_2.png)
+![](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/add_existing_project_2.png)
 
 ### 5. Create OpenTK GLControl object in your Form.cs
-![](https://github.com/AriNguyen/GL-Robot-Track-Control/tree/master/public_img/add_glcontrol.png)
+![](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/add_glcontrol.png)
 
