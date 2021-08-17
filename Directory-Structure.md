@@ -20,23 +20,23 @@ tello-waypoint # project root dir
 
 ## `Tello_GUI.sln`
 
-This is the Solution startup file, you should open this file using Visual Studio to access all the other directories of the C# app 
+This is the Solution startup file, you should open this file using Visual Studio to access all the other directories of the C# app. To run both the manual and the instruction mode, you have to connect your Tello to the computer via a Wifi connection. Once the drone starts up, it can be found in the wifi setting, simply click on it and connect.
 
 ## `Basic_GUI `
 
 Once the project is started up, you can access and run this mode on the directory bar (refer to the picture below)
-![alt text](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/tellodrone.jpg) <br />
+![alt text](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/directorybar.jpg) <br />
 
 
 The UI of this mode looks like this: <br />
-![alt text](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/tellodrone.jpg) <br />
+![alt text](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/manual.jpg) <br />
 
 ## `FlightPlan`
 
 Once the project is started up, you can access and run this mode on the directory bar (refer to the picture below)
-![alt text](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/tellodrone.jpg) <br />
+![alt text](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/directorybar.jpg) <br />
 The UI of this mode looks like this: <br />
-![alt text](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/tellodrone.jpg) <br />
+![alt text](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/auto.jpg) <br />
 
 ## `References`
 
