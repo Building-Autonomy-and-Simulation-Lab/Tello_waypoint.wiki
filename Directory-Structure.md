@@ -35,7 +35,7 @@ The UI of this mode looks like this: <br />
 
 Once the project is started up, you can access and run this mode on the directory bar (refer to the picture below)
 ![alt text](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/tellodrone.jpg) <br />
-The UI of this mode looks like this: 
+The UI of this mode looks like this: <br />
 ![alt text](https://github.com/nhatduy227/Tello_waypoint/blob/master/assets/tellodrone.jpg) <br />
 
 ## `References`
